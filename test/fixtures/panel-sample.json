@@ -1,0 +1,1562 @@
+{
+ "responseContext": {
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB"
+     },
+     {
+      "key": "cver",
+      "value": "2.20261217.11.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     {
+      "key": "GetTimelineViewPanel_rid",
+      "value": "0x93381d74f5e89e61"
+     }
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     },
+     {
+      "key": "visitor_data",
+      "value": "CgttWDJDaWZ6SE4xTSjPzJzZBjIKCgJDTxIEGgAgDkgBYqoCCqcCQ3RvQkNBVVNqQUVCcmRwT0NkaGtiRmJ2SG8xOTRDMHVscTM2UGZiYU4ybkN3aGk1aFh3eUw5QmRoUzlhRHJJbG85RkxodTRhcGFVV095OHkyaW1ubmQxZnpQM1FJOGdEOVZUcDBHU3BGb3dCNXljanNHbWlsWWxfTVJMRkpjVS1obkl2U0lpRWRXeS1NMHVuTVpUY1BuVkZ2cm1nbXk1eEI5dUQ2X0F4cWxCRmtjMWg5UkFhQWtuV1FzdmdGT0pOQVdmVEV5Z0ZNa1VCeng4dzZzUVdIeVI2c3d1VjFCbG50Q3B4a0k3REIzRmZWdGN4QXFTZkllY2xjNW9vSy05VzRqaExMWDNuRTVDMkxVV3VoSUNyYVhobUgtWlhnbVcyQjdUdWFBaw%3D%3D"
+     }
+    ]
+   },
+   {
+    "service": "GUIDED_HELP",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "2.20261217"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB"
+     }
+    ]
+   }
+  ],
+  "mainAppWebResponseContext": {
+   "loggedOut": true,
+   "trackingParam": "kVAfmPxhojaRbQPh_JDDgiO83TW8nIYN0RBxbHE4k1IawntKrW2ccP9JbLIzbrFacJ2R3UMBwOcC069TnuslLKPQSTS"
+  },
+  "responseId": "IhMI_sujruLgmAMVtQApAR2HQyLP",
+  "webResponseContextExtensionData": {
+   "webResponseContextPreloadData": {
+    "preloadMessageNames": [
+     "engagementPanelSectionListRenderer",
+     "engagementPanelTitleHeaderRenderer",
+     "buttonRenderer",
+     "sectionListRenderer",
+     "itemSectionRenderer",
+     "macroMarkersPanelItemViewModel",
+     "timelineItemViewModel",
+     "transcriptSegmentViewModel",
+     "searchInputViewModel"
+    ]
+   },
+   "hasDecorated": true
+  }
+ },
+ "content": {
+  "engagementPanelSectionListRenderer": {
+   "header": {
+    "engagementPanelTitleHeaderRenderer": {
+     "title": {
+      "runs": [
+       {
+        "text": "Transcripción"
+       }
+      ]
+     },
+     "visibilityButton": {
+      "buttonRenderer": {
+       "icon": {
+        "iconType": "CLOSE"
+       },
+       "trackingParams": "CAYQ8FsiEwj-y6Ou4uCYAxW1ACkBHYdDIs8=",
+       "accessibilityData": {
+        "accessibilityData": {
+         "label": "Cerrar"
+        }
+       },
+       "command": {
+        "clickTrackingParams": "CAYQ8FsiEwj-y6Ou4uCYAxW1ACkBHYdDIs_KAQTkmqbI",
+        "hideEngagementPanelEndpoint": {
+         "identifier": {
+          "tag": "PAmodern_transcript_view"
+         }
+        }
+       }
+      }
+     },
+     "trackingParams": "CAEQ040EIhMI_sujruLgmAMVtQApAR2HQyLP"
+    }
+   },
+   "content": {
+    "sectionListRenderer": {
+     "contents": [
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "0:18",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Conocemos bien el amor Tú conoces las reglas, igual que yo",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "0:18",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 58,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "18 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 0,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=18s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 18.64
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "0:27",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Lo que tengo en mente es un compromiso real Ningún otro chico te daría tanto",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "0:27",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 76,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "27 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 1,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=27s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 27.04
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "0:35",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Solo quiero expresarte lo que siento Necesito que puedas entender",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "0:35",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 65,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "35 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 2,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=35s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 35.16
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "0:43",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré Nunca te defraudaré Nunca te engañaré ni te dejaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "0:43",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 70,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "43 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 3,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=43s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 43
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "0:51",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te haré llorar Nunca te diré adiós Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "0:51",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 73,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "51 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 4,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=51s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 51.48
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:00",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nos conocemos desde hace tanto tiempo ya Tu corazón sufre, pero no lo quieres confesar",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:00",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 86,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 5,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=60s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 60.8
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:09",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "En el fondo, ambos sabemos lo que está pasando Conocemos el juego y lo vamos a jugar",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:09",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 84,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 9 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 6,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=69s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 69.12
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:17",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Y si me preguntas lo que siento No me digas que estás ciega a la verdad",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:17",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 71,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 17 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 7,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=77s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 77.4
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:25",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré Nunca te defraudaré Nunca te engañaré ni te dejaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:25",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 70,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 25 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 8,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=85s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 85.32
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:33",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te haré llorar Nunca te diré adiós Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:33",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 73,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 33 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 9,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=93s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 93.8
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:42",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré Nunca te defraudaré Nunca te engañaré ni te dejaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:42",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 70,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 42 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 10,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=102s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 102.2
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:50",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te haré llorar Nunca te diré adiós Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:50",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 73,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 50 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 11,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=110s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 110.76
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "1:59",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "(Ooh, nunca lo haré) (Ooh, nunca lo haré)",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "1:59",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 41,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "1 minuto y 59 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 12,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=119s&pp=0gcJCUYAhQB8QzpG",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 119.84,
+              "playerParams": "0gcJCUYAhQB8QzpG"
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:08",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré, nunca te abandonaré (Nunca lo haré) Nunca te abandonaré, nunca te abandonaré (Nunca lo haré)",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:08",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 113,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 8 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 13,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=128s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 128.48
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:16",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nos conocemos desde hace tanto tiempo ya Tu corazón sufre, pero no lo quieres confesar",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:16",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 86,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 16 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 14,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=136s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 136.76
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:25",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "En el fondo, ambos sabemos lo que está pasando Conocemos el juego y lo vamos a jugar",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:25",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 84,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 25 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 15,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=145s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 145.28
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:33",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Solo quiero expresarte lo que siento Necesito que puedas entender",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:33",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 65,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 33 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 16,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=153s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 153.36
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:41",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré Nunca te defraudaré Nunca te engañaré ni te dejaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:41",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 70,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 41 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 17,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=161s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 161.4
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:49",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te haré llorar Nunca te diré adiós Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:49",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 73,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 49 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 18,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=169s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 169.8
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "2:58",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré Nunca te defraudaré Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "2:58",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 72,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "2 minutos y 58 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 19,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=178s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 178.2
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "3:06",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te haré llorar Nunca te diré adiós Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "3:06",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 73,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "3 minutos y 6 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 20,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=186s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 186.72
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "3:15",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te abandonaré Nunca te defraudaré Nunca te engañaré ni te dejaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "3:15",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 70,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "3 minutos y 15 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 21,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=195s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 195.28
+             }
+            }
+           }
+          }
+         },
+         {
+          "macroMarkersPanelItemViewModel": {
+           "item": {
+            "timelineItemViewModel": {
+             "timestamp": "3:23",
+             "contentItems": [
+              {
+               "transcriptSegmentViewModel": {
+                "simpleText": "Nunca te haré llorar Nunca te diré adiós Nunca te mentiré ni te lastimaré",
+                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                "timestamp": "3:23",
+                "timestampUtf16Length": 4,
+                "textUtf16Length": 73,
+                "accessibilityHint": "Presiona dos veces para ir a este punto del video.",
+                "lightThemeColorPalette": {
+                 "additiveBackground": 558199753,
+                 "textSecondary": 4281813874
+                },
+                "darkThemeColorPalette": {
+                 "additiveBackground": 725971913,
+                 "textSecondary": 4289379807
+                },
+                "timestampA11yLabel": "3 minutos y 23 segundos"
+               }
+              }
+             ],
+             "style": "TIMELINE_VIEW_STYLE_MODERN"
+            }
+           },
+           "index": 22,
+           "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+           "panelId": "PAmodern_transcript_view",
+           "onTap": {
+            "innertubeCommand": {
+             "clickTrackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Miz8oBBOSapsg=",
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/watch?v=dQw4w9WgXcQ&t=203s",
+               "webPageType": "WEB_PAGE_TYPE_WATCH",
+               "rootVe": 3832
+              }
+             },
+             "watchEndpoint": {
+              "videoId": "dQw4w9WgXcQ",
+              "continuePlayback": true,
+              "startTimeSeconds": 203.36
+             }
+            }
+           }
+          }
+         }
+        ],
+        "trackingParams": "CAUQuy8YACITCP7Lo67i4JgDFbUAKQEdh0Mizw==",
+        "sectionIdentifier": "timeline_view_section0"
+       }
+      }
+     ],
+     "trackingParams": "CAIQui8iEwj-y6Ou4uCYAxW1ACkBHYdDIs8=",
+     "header": {
+      "searchInputViewModel": {
+       "placeholderText": "Buscar en transcripción",
+       "isFocused": false,
+       "onInputAction": {
+        "command": {
+         "innertubeCommand": {
+          "clickTrackingParams": "CAQQq9oHIhMI_sujruLgmAMVtQApAR2HQyLPygEE5JqmyA==",
+          "continuationCommand": {
+           "token": "kta-ngtAEhhQQW1vZGVybl90cmFuc2NyaXB0X3ZpZXcaJHFna1lDZ3RrVVhjMGR6bFhaMWhqVVJnQ01nY3VaWE10TkRFNQ%3D%3D",
+           "request": "CONTINUATION_REQUEST_TYPE_GET_PANEL"
+          }
+         }
+        }
+       },
+       "formSchema": {
+        "id": "timeline_search_input_form_id"
+       },
+       "clearButtonA11yLabel": "Borrar",
+       "backgroundStyle": "SEARCH_INPUT_BACKGROUND_STYLE_EP",
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CAQQq9oHIhMI_sujruLgmAMVtQApAR2HQyLP",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        }
+       }
+      }
+     },
+     "hideBottomSeparator": true,
+     "targetId": "PAmodern_transcript_view",
+     "floatingPillRenderers": {
+      "buttonRenderer": {
+       "buttonRenderer": {
+        "style": "STYLE_MONO_FILLED",
+        "size": "SIZE_DEFAULT",
+        "isDisabled": false,
+        "text": {
+         "simpleText": "Sincronizar con el tiempo del video"
+        },
+        "trackingParams": "CAMQ8FsiEwj-y6Ou4uCYAxW1ACkBHYdDIs8=",
+        "accessibilityData": {
+         "accessibilityData": {
+          "label": "Sincronizar con el tiempo del video"
+         }
+        }
+       }
+      },
+      "floatingPillType": "FLOATING_PILL_TYPE_MODERN_TRANSCRIPT"
+     },
+     "syncModelEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+     "selectedItemAlignmentPercentOffset": 0.1,
+     "webComponentHint": {
+      "componentVersion": "WEB_COMPONENT_VERSION_SHARED"
+     },
+     "headerStyle": "SECTION_LIST_HEADER_STYLE_STICKY"
+    }
+   },
+   "veType": 297672,
+   "disablePullRefresh": true,
+   "onShowCommands": [
+    {
+     "clickTrackingParams": "CAEQ040EIhMI_sujruLgmAMVtQApAR2HQyLPygEE5JqmyA==",
+     "updateTimedMarkersSyncObserverCommand": {
+      "isEnabled": true,
+      "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+      "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+     }
+    }
+   ],
+   "continuationService": "ENGAGEMENT_PANEL_CONTINUATION_SERVICE_PANEL",
+   "onCloseCommand": {
+    "clickTrackingParams": "CAEQ040EIhMI_sujruLgmAMVtQApAR2HQyLPygEE5JqmyA==",
+    "updateTimedMarkersSyncObserverCommand": {
+     "isEnabled": false,
+     "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+     "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+    }
+   },
+   "identifier": {
+    "surface": "ENGAGEMENT_PANEL_SURFACE_WATCH",
+    "tag": "PAmodern_transcript_view"
+   },
+   "onDestroyCommand": {
+    "clickTrackingParams": "CAEQ040EIhMI_sujruLgmAMVtQApAR2HQyLPygEE5JqmyA==",
+    "updateTimedMarkersSyncObserverCommand": {
+     "isEnabled": false,
+     "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+     "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+    }
+   },
+   "loggingDirectives": {
+    "trackingParams": "CAEQ040EIhMI_sujruLgmAMVtQApAR2HQyLP",
+    "visibility": {
+     "types": "12"
+    }
+   }
+  }
+ },
+ "trackingParams": "CAAQzP0HIhMI_sujruLgmAMVtQApAR2HQyLPygEE5JqmyA==",
+ "frameworkUpdates": {
+  "entityBatchUpdate": {
+   "mutations": [
+    {
+     "entityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "timedMarkersListSyncEntity": {
+       "key": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+       "timedListData": {
+        "sections": [
+         {
+          "sectionId": "timeline_view_section0",
+          "timedSyncDataList": [
+           {
+            "videoTimeMs": "18640",
+            "syncItemId": "timeline_view_sync_item0_0",
+            "endTimeMs": "26960"
+           },
+           {
+            "videoTimeMs": "27040",
+            "syncItemId": "timeline_view_sync_item0_1",
+            "endTimeMs": "35080"
+           },
+           {
+            "videoTimeMs": "35160",
+            "syncItemId": "timeline_view_sync_item0_2",
+            "endTimeMs": "42920"
+           },
+           {
+            "videoTimeMs": "43000",
+            "syncItemId": "timeline_view_sync_item0_3",
+            "endTimeMs": "51120"
+           },
+           {
+            "videoTimeMs": "51480",
+            "syncItemId": "timeline_view_sync_item0_4",
+            "endTimeMs": "59360"
+           },
+           {
+            "videoTimeMs": "60800",
+            "syncItemId": "timeline_view_sync_item0_5",
+            "endTimeMs": "69040"
+           },
+           {
+            "videoTimeMs": "69120",
+            "syncItemId": "timeline_view_sync_item0_6",
+            "endTimeMs": "77200"
+           },
+           {
+            "videoTimeMs": "77400",
+            "syncItemId": "timeline_view_sync_item0_7",
+            "endTimeMs": "85240"
+           },
+           {
+            "videoTimeMs": "85320",
+            "syncItemId": "timeline_view_sync_item0_8",
+            "endTimeMs": "93720"
+           },
+           {
+            "videoTimeMs": "93800",
+            "syncItemId": "timeline_view_sync_item0_9",
+            "endTimeMs": "102040"
+           },
+           {
+            "videoTimeMs": "102200",
+            "syncItemId": "timeline_view_sync_item0_10",
+            "endTimeMs": "110080"
+           },
+           {
+            "videoTimeMs": "110760",
+            "syncItemId": "timeline_view_sync_item0_11",
+            "endTimeMs": "118760"
+           },
+           {
+            "videoTimeMs": "119840",
+            "syncItemId": "timeline_view_sync_item0_12",
+            "endTimeMs": "127360"
+           },
+           {
+            "videoTimeMs": "128480",
+            "syncItemId": "timeline_view_sync_item0_13",
+            "endTimeMs": "135920"
+           },
+           {
+            "videoTimeMs": "136760",
+            "syncItemId": "timeline_view_sync_item0_14",
+            "endTimeMs": "145200"
+           },
+           {
+            "videoTimeMs": "145280",
+            "syncItemId": "timeline_view_sync_item0_15",
+            "endTimeMs": "153200"
+           },
+           {
+            "videoTimeMs": "153360",
+            "syncItemId": "timeline_view_sync_item0_16",
+            "endTimeMs": "161320"
+           },
+           {
+            "videoTimeMs": "161400",
+            "syncItemId": "timeline_view_sync_item0_17",
+            "endTimeMs": "169720"
+           },
+           {
+            "videoTimeMs": "169800",
+            "syncItemId": "timeline_view_sync_item0_18",
+            "endTimeMs": "177600"
+           },
+           {
+            "videoTimeMs": "178200",
+            "syncItemId": "timeline_view_sync_item0_19",
+            "endTimeMs": "186640"
+           },
+           {
+            "videoTimeMs": "186720",
+            "syncItemId": "timeline_view_sync_item0_20",
+            "endTimeMs": "195200"
+           },
+           {
+            "videoTimeMs": "195280",
+            "syncItemId": "timeline_view_sync_item0_21",
+            "endTimeMs": "203120"
+           },
+           {
+            "videoTimeMs": "203360",
+            "syncItemId": "timeline_view_sync_item0_22",
+            "endTimeMs": "211320"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     }
+    },
+    {
+     "entityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "markersEngagementPanelSyncEntity": {
+       "key": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+       "panelId": "PAmodern_transcript_view",
+       "syncEnabled": true
+      }
+     }
+    }
+   ],
+   "timestamp": {
+    "seconds": "1797727915",
+    "nanos": 163441989
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local test artifacts
+coverage/
+*.log
+npm-debug.log*
+
+# Local environment
+.env
+.env.*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
